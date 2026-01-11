@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">yotta</string>
+    <string name="default_web_client_id">PASTE_WEB_CLIENT_ID_DI_SINI</string>
+    <string name="default_android_client_id.apps.googleusercontent.com">PASTE_CLIENT_ID_DI_SINI</string>
+    <string name="judul_buat_pesanan">Buat Pesanan Baru</string>
+    <string name="judul_riwayat">Riwayat Pesanan Anda (CRUD)</string>
+    <string name="hint_nama_minuman">Nama Minuman (Contoh: Choco Belgian)</string>
+    <string name="hint_jumlah">Jumlah</string>
+    <string name="btn_pesan_sekarang">Pesan Sekarang</string>
+    <string name="notif_channel_name">Pesanan Yotta</string>
+    <string name="notif_title_success">Pesanan Berhasil!</string>
+    <string name="notif_msg_success">Menu %1$s telah ditambahkan ke database.</string>
+    <string name="format_list_pesanan">%1$s (%2$s cup)</string>
+</resources>

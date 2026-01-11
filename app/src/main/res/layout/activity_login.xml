@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- LOGO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="YOTTA!"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_dark"
+            android:layout_gravity="center"
+            android:layout_marginTop="32dp"/>
+
+        <!-- CARD LOGIN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_marginTop="32dp"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Masuk Akun"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/green_dark"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Yo! masuk akun dan nikmati benefit Yotta Apps"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"/>
+
+            <!-- EMAIL -->
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="24dp"/>
+
+            <!-- PASSWORD -->
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Kata Sandi"
+                android:inputType="textPassword"
+                android:layout_marginTop="16dp"/>
+
+            <!-- LUPA PASSWORD -->
+            <TextView
+                android:id="@+id/tvForgot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lupa kata sandi?"
+                android:textColor="@color/green_dark"
+                android:layout_gravity="end"
+                android:layout_marginTop="8dp"/>
+
+            <!-- BUTTON LOGIN -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MASUK"
+                android:backgroundTint="@color/green_button"
+                android:textColor="@color/white"
+                android:layout_marginTop="24dp"/>
+
+            <!-- GOOGLE -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Atau gunakan akun"
+                android:layout_gravity="center"
+                android:layout_marginTop="24dp"/>
+
+            <Button
+                android:id="@+id/btnGoogle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Masuk dengan Google"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- DAFTAR -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Belum punya akun?"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DAFTAR SEKARANG"
+            android:background="@color/green_button"
+            android:textColor="@color/white"
+            android:layout_gravity="center"/>
+
+    </LinearLayout>
+</ScrollView>
+

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "426169574362",
+    "firebase_url": "https://yotta-5b7af-default-rtdb.firebaseio.com",
+    "project_id": "yotta-5b7af",
+    "storage_bucket": "yotta-5b7af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426169574362:android:6fa5d8a153dca7dbe4d6e3",
+        "android_client_info": {
+          "package_name": "com.example.yotta"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "426169574362-v81asujtqbqtr0k7dpn4em1fo5ioeqj9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.yotta",
+            "certificate_hash": "2e5cdabb1e572d8a089c87f8edb862028e5d436b"
+          }
+        },
+        {
+          "client_id": "426169574362-h998ekfcrb4978q3cteqcp99afqpk8j7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbyrYnydlHDdSj2_oK0wMR1xdv6OP8Oe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "426169574362-g7904p70c1mhuok4rbq16o4dih2s25v7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
